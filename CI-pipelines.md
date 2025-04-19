@@ -9,7 +9,9 @@ The CI pipeline will trigger, compile the code into binaries for each platform, 
 ### Useful commands for local testing
 
 build for the current platform (`cargo dist build`)
+
 check what CI will build (`cargo dist plan`)
+
 check the release process on pull-requests
 
 ## CI pipeline for unit tests
